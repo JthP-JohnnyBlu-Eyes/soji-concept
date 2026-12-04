@@ -5,7 +5,12 @@
       "settings": {
         "link_1": "/collections/nieuw-binnen",
         "link_2": "/collections/alle-sieraden",
-        "text": "Handgemaakte sieraden van 925 sterling zilver en echte edelstenen.\nStuk voor stuk met de hand uitgekozen."
+        "text": "Handgemaakte sieraden van 925 sterling zilver en echte edelstenen.\nStuk voor stuk met de hand uitgekozen.",
+        "eyebrow": "India · Tibet · Nepal · Mexico",
+        "title": "Zilver met een verhaal,",
+        "title_accent": "voor jouw intentie",
+        "button_1": "Shop nieuw binnen",
+        "button_2": "Vind je steen"
       }
     },
     "usp": {
@@ -34,12 +39,17 @@
         "u1",
         "u2",
         "u3"
-      ]
+      ],
+      "settings": {}
     },
     "promo": {
       "type": "promo-banner",
       "settings": {
-        "link": "/collections/topstukken"
+        "link": "/collections/topstukken",
+        "eyebrow": "Vanaf 1 december",
+        "title": "Topstukken uit onze winkel, met mooie aanbiedingen",
+        "text": "Een handvol prachtstukken. Op is op.",
+        "link_label": "Bekijk de topstukken"
       }
     },
     "new": {
@@ -136,7 +146,11 @@
         "c7",
         "c8",
         "c9"
-      ]
+      ],
+      "settings": {
+        "title": "Shop op kleur",
+        "text": "Zoals in onze winkel: elke kleur zijn eigen plank."
+      }
     },
     "stones": {
       "type": "stone-row",
@@ -223,15 +237,31 @@
         "s6",
         "s7",
         "s8"
-      ]
+      ],
+      "settings": {
+        "title": "Shop op edelsteen",
+        "text": "Elke steen zijn eigen betekenis."
+      }
     },
     "story": {
       "type": "story-teaser",
-      "settings": {}
+      "settings": {
+        "eyebrow": "Ons verhaal",
+        "title": "Van de Prinsestraat naar soji.nl",
+        "text": "Jarenlang vond je ons in Den Haag. Nu brengen we ons zilver online, met dezelfde liefde voor het ambacht.",
+        "link_label": "Lees ons verhaal"
+      }
     },
     "insta": {
       "type": "instagram-newsletter",
-      "settings": {}
+      "settings": {
+        "insta_eyebrow": "Gezien op Instagram",
+        "insta_title": "Zag je een stuk in onze story? Zoek op de code.",
+        "insta_text": "Elke post en story krijgt de code van het stuk erbij. Volg @soji.gifts",
+        "news_eyebrow": "7 april 2027",
+        "news_title": "De nieuwe India-collectie",
+        "news_text": "Volg onze inkooptrip en zie de nieuwe stukken als eerste."
+      }
     }
   },
   "order": [

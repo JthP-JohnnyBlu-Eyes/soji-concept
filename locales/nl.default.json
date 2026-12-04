@@ -16,7 +16,8 @@
     "product_code": "Productcode",
     "code_placeholder": "bijv. SJ-0412",
     "not_found": "Deze pagina bestaat niet (meer)",
-    "back_home": "Terug naar home"
+    "back_home": "Terug naar home",
+    "language": "Taal"
   },
   "sections": {
     "empty_collection": "Kies in de theme-editor een collectie voor deze sectie."

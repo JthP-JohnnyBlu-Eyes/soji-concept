@@ -16,7 +16,8 @@
       {%- endif -%}
       {%- if section.settings.tagline != blank -%}<span>{{ section.settings.tagline }}</span>{%- endif -%}
     </a>
-    <div style="display: flex">
+    <div class="top__tools">
+      {% render 'language-switcher', variant: 'light' %}
       <a class="icon" href="{{ routes.search_url }}" aria-label="{{ 'general.search' | t }}">{% render 'icon', name: 'search' %}</a>
       <a class="icon" href="{{ routes.cart_url }}" aria-label="{{ 'general.cart_count' | t: count: cart.item_count }}">
         {% render 'icon', name: 'bag' %}

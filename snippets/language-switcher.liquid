@@ -1,0 +1,21 @@
+{%- comment -%}
+  NL / EN toggle. Shows only when the store has more than one published language
+  (Settings > Languages). Works without JavaScript: each button submits the language.
+  Usage: {% render 'language-switcher', variant: 'light' %}  (variant: 'light' on paper, 'dark' on petrol)
+{%- endcomment -%}
+{%- if localization.available_languages.size > 1 -%}
+  {%- assign lang_class = 'lang lang--' | append: variant -%}
+  {%- if variant == blank -%}{%- assign lang_class = 'lang lang--light' -%}{%- endif -%}
+  {%- form 'localization', class: lang_class -%}
+    <div class="lang__group" role="group" aria-label="{{ 'general.language' | t }}">
+      {%- for language in localization.available_languages -%}
+        {%- assign is_current = false -%}
+        {%- if language.iso_code == localization.language.iso_code -%}{%- assign is_current = true -%}{%- endif -%}
+        <button class="lang__btn" type="submit" name="language_code" value="{{ language.iso_code }}" lang="{{ language.iso_code }}"{% if is_current %} aria-current="true"{% endif %}>
+          <span aria-hidden="true">{{ language.iso_code | upcase }}</span>
+          <span class="sr">{{ language.endonym_name | capitalize }}</span>
+        </button>
+      {%- endfor -%}
+    </div>
+  {%- endform -%}
+{%- endif -%}

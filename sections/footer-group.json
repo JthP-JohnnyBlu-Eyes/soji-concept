@@ -2,7 +2,17 @@
   "type": "footer",
   "name": "Footer",
   "sections": {
-    "footer": { "type": "footer", "settings": { "menu_1": "footer" } }
+    "footer": {
+      "type": "footer",
+      "settings": {
+        "menu_1": "footer",
+        "text": "Zilveren sieraden met een ziel, vanuit Den Haag.",
+        "payments": "iDEAL | Wero · Visa · Mastercard · PayPal",
+        "legal": "Den Haag · KvK [nummer]"
+      }
+    }
   },
-  "order": ["footer"]
+  "order": [
+    "footer"
+  ]
 }

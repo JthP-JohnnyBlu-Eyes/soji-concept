@@ -1,0 +1,84 @@
+{
+  "general": {
+    "skip_to_content": "Skip to content",
+    "page": "page {{ page }}",
+    "menu": "Menu",
+    "main_menu": "Main menu",
+    "search": "Search",
+    "cart_count": {
+      "one": "Cart, {{ count }} item",
+      "other": "Cart, {{ count }} items"
+    },
+    "view_all": "View all",
+    "home": "Home",
+    "breadcrumbs": "Breadcrumbs",
+    "pagination": "Pagination",
+    "product_code": "Product code",
+    "code_placeholder": "e.g. SJ-0412",
+    "not_found": "This page doesn't exist (anymore)",
+    "back_home": "Back to home",
+    "language": "Language"
+  },
+  "sections": {
+    "empty_collection": "Choose a collection for this section in the theme editor."
+  },
+  "products": {
+    "sale": "Sale",
+    "unique": "One of a kind",
+    "code": "Code",
+    "last_one": "Only 1 in stock · you get this exact piece",
+    "stone": "Stone",
+    "silver": "Silver",
+    "size": "Size",
+    "weight": "Weight",
+    "origin": "Origin",
+    "add": "Add to cart",
+    "sold_out": "Sold out",
+    "show_photo": "Show photo {{ number }}"
+  },
+  "collections": {
+    "all": "All collections",
+    "count": {
+      "one": "{{ count }} piece",
+      "other": "{{ count }} pieces"
+    },
+    "clear": "Clear filters",
+    "sort": "Sort",
+    "apply": "Apply",
+    "empty": "Nothing in this selection yet."
+  },
+  "cart": {
+    "title": "Cart",
+    "remove": "Remove",
+    "quantity": "Quantity",
+    "subtotal": "Subtotal",
+    "shipping_note": "Shipping and VAT are shown at checkout.",
+    "update": "Update",
+    "checkout": "Check out",
+    "empty": "Your cart is empty.",
+    "continue": "Continue shopping"
+  },
+  "search": {
+    "title": "Search",
+    "label": "Search for a piece or code",
+    "placeholder": "Search by name, stone or code",
+    "count": {
+      "one": "{{ count }} result for ‘{{ terms }}’",
+      "other": "{{ count }} results for ‘{{ terms }}’"
+    }
+  },
+  "newsletter": {
+    "email": "Email address",
+    "placeholder": "you@example.com",
+    "button": "Put me on the list",
+    "success": "Thank you, you're on the list.",
+    "opt_newsletter": "Newsletter",
+    "opt_india": "The new India collection",
+    "opt_legend": "What would you like to hear about?"
+  },
+  "password": {
+    "enter": "Enter the shop with a password",
+    "label": "Password",
+    "button": "Enter"
+  }
+}
