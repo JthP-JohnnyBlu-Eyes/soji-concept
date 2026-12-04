@@ -11,15 +11,15 @@
   assign h = 76
   assign r = '50%'
   case product.type
-    when 'Armbanden'
+    when 'Armbanden', 'Bracelets'
       assign w = 96
       assign h = 40
       assign r = '20px'
-    when 'Kettingen'
+    when 'Kettingen', 'Necklaces'
       assign w = 64
       assign h = 80
       assign r = '50% 50% 50% 50% / 40% 40% 60% 60%'
-    when 'Oorbellen'
+    when 'Oorbellen', 'Earrings'
       assign w = 40
       assign h = 60
       assign r = '50% 50% 50% 50% / 60% 60% 40% 40%'
