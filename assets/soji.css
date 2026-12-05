@@ -167,3 +167,5 @@ button{cursor:pointer}
 .top__tools{display:flex;align-items:center}
 .top__tools .lang{margin-right:4px}
 .pw-lang{position:absolute;top:16px;right:16px;z-index:2}
+.pw-lang .lang__btn{font-size:14px;min-width:46px;min-height:38px}
+@media (min-width:900px){.pw-lang{top:24px;right:24px}}
