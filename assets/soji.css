@@ -156,7 +156,7 @@ button{cursor:pointer}
 /* Language toggle (NL / EN) */
 .lang{margin:0;display:flex;align-items:center}
 .lang__group{display:inline-flex;border:1px solid var(--line);border-radius:999px;padding:2px;gap:2px}
-.lang__btn{font:inherit;font-size:12px;font-weight:600;letter-spacing:.08em;min-width:36px;min-height:32px;padding:0 10px;border:0;border-radius:999px;background:transparent;color:var(--petrol);cursor:pointer}
+.lang__btn{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;font:inherit;font-size:12px;font-weight:600;letter-spacing:.08em;min-width:36px;min-height:32px;padding:0 10px;border:0;border-radius:999px;background:transparent;color:var(--petrol);cursor:pointer}
 .lang__btn:hover{background:var(--soft)}
 .lang__btn[aria-current="true"]{background:var(--petrol);color:var(--ivory)}
 .lang__btn:focus-visible{outline:2px solid var(--teal);outline-offset:2px}

@@ -1,21 +1,39 @@
 {%- comment -%}
   NL / EN toggle. Shows only when the store has more than one published language
-  (Settings > Languages). Works without JavaScript: each button submits the language.
+  (Settings > Languages). Plain links to the same page in the other language
+  (e.g. /password <-> /en/password), so it also works on the password page.
   Usage: {% render 'language-switcher', variant: 'light' %}  (variant: 'light' on paper, 'dark' on petrol)
 {%- endcomment -%}
 {%- if localization.available_languages.size > 1 -%}
   {%- assign lang_class = 'lang lang--' | append: variant -%}
   {%- if variant == blank -%}{%- assign lang_class = 'lang lang--light' -%}{%- endif -%}
-  {%- form 'localization', class: lang_class -%}
-    <div class="lang__group" role="group" aria-label="{{ 'general.language' | t }}">
+  {%- liquid
+    assign current_path = request.path
+    if routes.root_url != '/'
+      assign current_path = current_path | remove_first: routes.root_url
+    endif
+    if current_path == blank
+      assign current_path = '/'
+    endif
+  -%}
+  <nav class="{{ lang_class }}" aria-label="{{ 'general.language' | t }}">
+    <div class="lang__group">
       {%- for language in localization.available_languages -%}
-        {%- assign is_current = false -%}
-        {%- if language.iso_code == localization.language.iso_code -%}{%- assign is_current = true -%}{%- endif -%}
-        <button class="lang__btn" type="submit" name="language_code" value="{{ language.iso_code }}" lang="{{ language.iso_code }}"{% if is_current %} aria-current="true"{% endif %}>
+        {%- liquid
+          assign root = language.root_url
+          if root == '/'
+            assign href = current_path
+          elsif current_path == '/'
+            assign href = root
+          else
+            assign href = root | append: current_path
+          endif
+        -%}
+        <a class="lang__btn" href="{{ href }}" hreflang="{{ language.iso_code }}" lang="{{ language.iso_code }}"{% if language.iso_code == localization.language.iso_code %} aria-current="true"{% endif %}>
           <span aria-hidden="true">{{ language.iso_code | upcase }}</span>
           <span class="sr">{{ language.endonym_name | capitalize }}</span>
-        </button>
+        </a>
       {%- endfor -%}
     </div>
-  {%- endform -%}
+  </nav>
 {%- endif -%}
