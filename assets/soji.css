@@ -169,3 +169,4 @@ button{cursor:pointer}
 .pw-lang{position:absolute;top:16px;right:16px;z-index:2}
 .pw-lang .lang__btn{font-size:14px;min-width:46px;min-height:38px}
 @media (min-width:900px){.pw-lang{top:24px;right:24px}}
+.hero p.pw-subtitle{margin:-4px 0 0;color:var(--mint);font-weight:600;font-size:15px;letter-spacing:.14em;text-transform:uppercase}
