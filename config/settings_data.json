@@ -2,7 +2,9 @@
   "current": "Default",
   "presets": {
     "Default": {
-      "color_accent": "#0A7F81",
+      "color_accent": "#1F807C",
+      "color_brand": "#238C87",
+      "color_brand_deep": "#1C7C7A",
       "color_dark": "#0E3F42",
       "color_background": "#F7F2E7",
       "payment_line": "iDEAL | Wero · Visa · Mastercard · PayPal"

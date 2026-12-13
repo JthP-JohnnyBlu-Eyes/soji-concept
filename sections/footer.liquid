@@ -2,7 +2,7 @@
   <div class="foot__in">
     <div class="foot__logo">
       <img src="{{ 'soji-logo-ivory.png' | asset_url }}" alt="{{ shop.name }}" width="400" height="171" loading="lazy">
-      {%- if section.settings.text != blank -%}<p style="font-size: 14px; color: #C7D6D4">{{ section.settings.text }}</p>{%- endif -%}
+      {%- if section.settings.text != blank -%}<p style="font-size: 14px; color: var(--ivory)">{{ section.settings.text }}</p>{%- endif -%}
     </div>
     <div>
       <b>{{ section.settings.menu_1.title }}</b>

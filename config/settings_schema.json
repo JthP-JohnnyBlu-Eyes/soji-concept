@@ -10,7 +10,9 @@
   {
     "name": "Huisstijl",
     "settings": [
-      { "type": "color", "id": "color_accent", "label": "Turquoise (knoppen)", "default": "#0A7F81" },
+      { "type": "color", "id": "color_brand", "label": "Logo-turquoise (achtergrond bovenaan, licht)", "default": "#238C87" },
+      { "type": "color", "id": "color_brand_deep", "label": "Logo-turquoise (achtergrond, donkere kant verloop)", "default": "#1C7C7A" },
+      { "type": "color", "id": "color_accent", "label": "Turquoise (knoppen)", "default": "#1F807C" },
       { "type": "color", "id": "color_dark", "label": "Petrol (donker)", "default": "#0E3F42" },
       { "type": "color", "id": "color_background", "label": "Ivoor (achtergrond)", "default": "#F7F2E7" },
       { "type": "image_picker", "id": "favicon", "label": "Favicon" },
