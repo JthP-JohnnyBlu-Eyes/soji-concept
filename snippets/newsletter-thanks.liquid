@@ -1,0 +1,12 @@
+{%- comment -%} Bedankbericht na inschrijving voor de nieuwsbrief. variant: 'dark' (op de turquoise wachtwoordpagina) of 'light'. {%- endcomment -%}
+<div class="nl-thanks nl-thanks--{{ variant | default: 'light' }}" role="status" id="nieuwsbrief-bedankt">
+  <span class="nl-thanks__icon" aria-hidden="true">&#10003;</span>
+  <p class="nl-thanks__title">{{ 'newsletter.thanks_title' | t }}</p>
+  <p class="nl-thanks__text">{{ 'newsletter.thanks_text' | t }}</p>
+</div>
+<script>
+  (function () {
+    var el = document.getElementById('nieuwsbrief-bedankt');
+    if (el && el.scrollIntoView) el.scrollIntoView({ block: 'center' });
+  })();
+</script>
