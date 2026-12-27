@@ -72,6 +72,8 @@
     "placeholder": "you@example.com",
     "button": "Put me on the list",
     "success": "Thank you, you're on the list.",
+    "thanks_title": "Thank you for subscribing!",
+    "thanks_text": "We'll send out our first newsletter at the beginning of January. Keep an eye on your inbox!",
     "opt_newsletter": "Newsletter",
     "opt_india": "The new India collection",
     "opt_legend": "What would you like to hear about?"
